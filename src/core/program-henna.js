@@ -25,7 +25,7 @@
 
 export const PROGRAM_ID = "henna";
 export const CLIENT_NAME = "Henna";
-export const APP_VERSION = "5.15.0-beta1";
+export const APP_VERSION = "5.16.0-beta1";
 
 /* --------------------------------- Slots --------------------------------- */
 // One slot: strength. Walking is a daily check rather than a scheduled block,
